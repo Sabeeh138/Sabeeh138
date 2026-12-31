@@ -1,48 +1,120 @@
-<img src="./assets/sabeeh.png" width="100%" alt="Muhammad Sabeeh · AI Engineer">
+<img src="./assets/sabeeh.webp" width="100%" alt="Muhammad Sabeeh · AI Engineer">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammadsabeeh138/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.topcoder.com/members/75300">Topcoder</a> &nbsp; · &nbsp;
-  <a href="https://github.com/Sabeeh138?tab=repositories">All repositories</a>
+  <a href="https://www.linkedin.com/in/muhammadsabeeh138/"><img src="./assets/linkedin.svg" width="27%" alt="LinkedIn"></a>&nbsp;
+  <a href="https://www.topcoder.com/members/75300"><img src="./assets/topcoder.svg" width="27%" alt="Topcoder"></a>&nbsp;
+  <a href="https://github.com/Sabeeh138?tab=repositories"><img src="./assets/repos.svg" width="34%" alt="All repositories"></a>
 </p>
 
-I’m **Sabeeh**, an AI student at **FAST-NUCES Karachi**. I build retrieval systems, computer vision models, and developer tools with Python, PyTorch, and FastAPI. My favorite part is figuring out how to test them.
+## Hey, I’m Sabeeh 👋
 
-## Failures that look like success
+I study **Artificial Intelligence at FAST-NUCES Karachi**. I build tools that repair browser tests, trace AI answers back to their sources, and make sense of images and speech.
+
+My favorite part is designing a test that might break the whole thing. What happens if a checkout button moves, a model quotes the right paragraph for the wrong reason, or a network link goes down mid-route?
+
+## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Sabeeh138/HealWright"><img src="./assets/healwright.png" width="100%" alt="HealWright"></a>
-      <p><strong>What if “Cancel” appears where “Confirm” used to be?</strong></p>
-      <p>Our Playwright plugin tests a replacement button in an isolated browser and checks the outcome before it repairs a broken selector.</p>
-      <p>Across three runs of our 50-scenario benchmark, it accepted <strong>zero false repairs</strong> on the trap cases.</p>
+      <a href="https://github.com/Sabeeh138/HealWright"><img src="./assets/healwright.webp" width="100%" alt="HealWright"></a>
+      <p><strong>Self-healing browser tests</strong></p>
+      <p>Our Playwright plugin tries a replacement button in an isolated browser and checks what the click actually did before it proposes a patch.</p>
+      <p><strong>92% of repairs</strong> needed no model call.</p>
+      <code>Python</code> <code>Playwright</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Sabeeh138/ClaimVeritas"><img src="./assets/claimveritas.png" width="100%" alt="ClaimVeritas"></a>
-      <p><strong>Can a model quote the law perfectly and still get it wrong?</strong></p>
-      <p>Our retrieval system checks claims against the EU AI Act and traces each quotation to its original passage.</p>
-      <p>All <strong>30 quotes</strong> matched the source exactly. Five of the 20 verdicts still differed from the benchmark answers.</p>
+      <a href="https://github.com/Sabeeh138/ClaimVeritas"><img src="./assets/claimveritas.webp" width="100%" alt="ClaimVeritas"></a>
+      <p><strong>Fact-checking with citations</strong></p>
+      <p>We built a retrieval system that checks claims against 347 sections of the EU AI Act. You can follow each quote back to its source.</p>
+      <p><strong>30 of 30 quotes</strong> matched the text exactly.</p>
+      <code>LangGraph</code> <code>pgvector</code>
     </td>
   </tr>
   <tr>
-    <td><a href="https://healwright.vercel.app/"><strong>Watch the demo</strong></a> · <a href="https://github.com/Sabeeh138/HealWright/blob/main/docs/BENCHMARK.md">Benchmark</a> · <a href="https://github.com/Sabeeh138/HealWright">Code</a></td>
-    <td><a href="https://github.com/Sabeeh138/ClaimVeritas/blob/HEAD/evaluation/results/admission-v3/analysis.md"><strong>Explore the five cases</strong></a> · <a href="https://github.com/Sabeeh138/ClaimVeritas/blob/HEAD/docs/ClaimVeritas-Report.pdf">Report</a> · <a href="https://github.com/Sabeeh138/ClaimVeritas">Code</a></td>
+    <td><a href="https://healwright.vercel.app/"><strong>Watch demo</strong></a> · <a href="https://github.com/Sabeeh138/HealWright">Code</a></td>
+    <td><a href="https://github.com/Sabeeh138/ClaimVeritas/blob/HEAD/docs/ClaimVeritas-Report.pdf"><strong>Read report</strong></a> · <a href="https://github.com/Sabeeh138/ClaimVeritas">Code</a></td>
   </tr>
 </table>
 
-## Research and experiments
+## Inside the experiments
 
-**[PRISM-U](https://github.com/Sabeeh138/PRISM-U) · Machine unlearning**<br>
-How do you check whether a model has forgotten a record without revealing too much about the records it kept? Our auditor chooses its next query based on the evidence so far and the privacy budget left.
+### What if “Cancel” moves where “Confirm” used to be?
 
-**[UPAR Challenge](https://github.com/Sabeeh138/UPAR_Challenge_2027_submission) · Computer vision**<br>
-We paired a whole-image classifier with one that looks separately at the head, torso, and lower body. The ensemble reached an **81.86% harmonic mean** across 33,407 validation images. [Read the paper](https://github.com/Sabeeh138/UPAR_Challenge_2027_submission/blob/main/report/Anatomical_Strip_Routed_ConvNeXt_with_Source_Prior_Harmonic_Calibration_for_Pedestrian_Attribute_Recognition.pdf)
+A browser test can pass even when it cancels the order. So we built a shop that logs the action the server received. Across **50 test scenarios**, we changed labels, moved buttons, planted five look-alikes and removed five targets entirely.
+
+<a href="https://github.com/Sabeeh138/HealWright/blob/main/docs/BENCHMARK.md"><img src="./assets/chaos.svg" width="100%" alt="HealWright accepted three false repairs per run on ten traps with the verifier off and zero with it on."></a>
+
+We replayed the same model answers with verification on and off. **In all three runs**, the verifier caught every false repair on the traps. The repair rate on ordinary changes dipped from 100% to 99.2%.
+
+[Inspect the benchmark](https://github.com/Sabeeh138/HealWright/blob/main/docs/BENCHMARK.md) · [Explore the test shop](https://github.com/Sabeeh138/HealWright/tree/main/chaos_store)
+
+### Your turn to check a claim
+
+Imagine someone claims a regulation requires a particular programming language. The passages you found describe general software requirements and never name a language. Would you label the claim **contradicted** or **insufficient evidence**?
+
+<details>
+<summary><strong>Reveal the ClaimVeritas result</strong></summary>
+
+Our system chose **contradicted**. The benchmark chose **insufficient evidence**. The missing detail left the question open. To contradict the claim, the system would need a passage that rules it out.
+
+This was one of five disagreements in 20 cases, even though every quotation matched its source. That's why I track citation accuracy and verdict agreement separately.
+
+We used AI-annotated reference answers without independent legal review. [Read the five disagreements](https://github.com/Sabeeh138/ClaimVeritas/blob/HEAD/evaluation/results/admission-v3/analysis.md)
+
+</details>
+
+## Research projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sabeeh138/PRISM-U"><img src="./assets/prism-u.webp" width="100%" alt="PRISM-U"></a>
+      <p><strong>Machine unlearning</strong></p>
+      <p>How can we check that a model forgot one record while protecting the records it kept? Our auditor weighs the privacy cost of each question.</p>
+      <p>On the held-out test set (seed 42), estimated leakage fell from <strong>0.95 to 0.59</strong> compared with a privacy-blind auditor. It took four more queries on average.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sabeeh138/UPAR_Challenge_2027_submission"><img src="./assets/upar.webp" width="100%" alt="UPAR Challenge"></a>
+      <p><strong>Computer vision</strong></p>
+      <p>Can a model spot a small detail like a hat more easily if it sees a smaller region? We combined a whole-image classifier with one that examines separate body regions.</p>
+      <p>Across 33,407 validation images, the ensemble lifted the harmonic mean of label accuracy and F1 from <strong>81.33% to 81.86%</strong>.</p>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Sabeeh138/PRISM-U"><strong>Results</strong></a> · <a href="https://github.com/Sabeeh138/PRISM-U/blob/main/dashboard/app.py">Dashboard code</a></td>
+    <td><a href="https://github.com/Sabeeh138/UPAR_Challenge_2027_submission/blob/main/report/Anatomical_Strip_Routed_ConvNeXt_with_Source_Prior_Harmonic_Calibration_for_Pedestrian_Attribute_Recognition.pdf"><strong>Paper</strong></a> · <a href="https://github.com/Sabeeh138/UPAR_Challenge_2027_submission/blob/main/results/tables/ablation_results.csv">Results</a></td>
+  </tr>
+</table>
+
+## My toolkit
+
+<p align="center">
+  <a href="https://github.com/tandpfun/skill-icons"><img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,sklearn,opencv,fastapi,react,postgres,mongodb,docker,aws,git,linux&amp;perline=7" width="440" alt="Python, C++, PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, React, PostgreSQL, MongoDB, Docker, AWS, Git and Linux"></a>
+</p>
+
+- **Models** · I use PyTorch for vision and reinforcement learning, Whisper for transcription, and OpenCV for video processing.
+- **Retrieval and agents** · I use LangGraph to organize multi-step searches and PostgreSQL with pgvector to find relevant passages.
+- **Applications** · I connect Python models to React interfaces with FastAPI and WebSockets, then package services with Docker.
+
+## More projects
 
 **[Adaptive Routing](https://github.com/Sabeeh138/DRL-Adaptive-Routing) · Reinforcement learning**<br>
-We put two learning agents and Dijkstra’s algorithm on the same simulated network, then introduced congestion and link failures to see how each routed traffic.
+We put DQN, Double DQN and Dijkstra’s algorithm on the same simulated network in ns-3. We then introduced congestion and broken links to see which routes kept packets moving.
+
+**[Multimodal Interview Intelligence](https://github.com/Sabeeh138/Multimodal-Interview-Intelligence) · Speech and vision**<br>
+We combined a Whisper transcript with voice and facial cues to give people feedback on practice interviews. A React dashboard brings the feedback together.
+
+**[VeriDrive](https://github.com/Sabeeh138/Devops-Project) · ML operations**<br>
+We built a review dashboard for a car rental prototype. Reviewers can inspect the reasons behind a model score and record their own decision. The repository also includes drift checks and model promotion with MLflow.
 
 ## Side quests
 
-- [Rubik’s Cube Race](https://github.com/Sabeeh138/rubiks-cube-race-ai-engineering) lets you replay a language model’s moves and see exactly where it went off course.
-- [Movie Emotion Pipeline](https://github.com/Sabeeh138/Projects/tree/main/Movie%20Emotion%20Pipeline) turns film reviews into a graph of moods, movies, and directors so you can pick a film by how you want to feel.
+- 🧩 **[Race a language model](https://github.com/Sabeeh138/rubiks-cube-race-ai-engineering)** through a Rubik’s Cube solve. Replay its moves and see where it goes off course.
+- 🍿 **[Find a movie by mood](https://github.com/Sabeeh138/Projects/tree/main/Movie%20Emotion%20Pipeline)** with a graph that connects emotions in reviews to films and directors.
+
+## Let’s connect
+
+Working on an AI agent, a retrieval system, or a tricky evaluation problem? [Send me a message on LinkedIn](https://www.linkedin.com/in/muhammadsabeeh138/). I’d love to hear which test case surprised you.
+
+<img src="./assets/karachi-night.webp" width="100%" alt="A rooftop cat watching the lights of Karachi across the water at night.">

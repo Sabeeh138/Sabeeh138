@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="224" viewBox="0 0 800 224" role="img" aria-labelledby="title desc">
+  <title id="title">HealWright · false repairs per run</title>
+  <desc id="desc">Across ten trap cases, three false repairs with verification off and zero with it on. Each square represents one case.</desc>
+  <style>
+    text {font-family:Consolas,'Liberation Mono',monospace;font-weight:700}
+    @media (prefers-reduced-motion:no-preference) {
+      .cursor {animation: blink 1.6s steps(2,end) infinite}
+      @keyframes blink {50% {opacity:0.15}}
+    }
+  </style>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#0b1031"/><stop offset="1" stop-color="#25144c"/></linearGradient>
+    <g id="wrong">
+      <rect width="34" height="34" rx="4" fill="#5d223f" stroke="#ff8091" stroke-width="2"/>
+      <path d="M9 9l16 16m0-16L9 25" stroke="#ff8794" stroke-width="5"/>
+    </g>
+    <g id="safe">
+      <rect width="34" height="34" rx="4" fill="#123c48" stroke="#47c9ae" stroke-width="2"/>
+      <path d="M7 17l7 7 13-15" fill="none" stroke="#78f1c5" stroke-width="5"/>
+    </g>
+  </defs>
+  <rect width="800" height="224" rx="12" fill="url(#bg)"/>
+  <path fill="#ffb568" d="M30 21h7v5h5v5h5v6h-5v5h-5v5h-7v-7h5v-4h4v-4h-4v-4h-5z"/>
+  <text x="63" y="43" font-size="26" letter-spacing="1.2" fill="#fff3d4">FALSE REPAIRS PER RUN</text>
+  <rect class="cursor" x="427" y="23" width="13" height="21" fill="#77f3bf"/>
+  <text x="770" y="42" font-size="21" text-anchor="end" fill="#cfbfff">10 TRAP CASES</text>
+  <path d="M29 64H771" stroke="#514274" stroke-width="2"/>
+  <g fill="#fff3d4" font-size="24">
+    <text x="30" y="115">Verifier OFF</text>
+    <text x="30" y="184">Verifier ON</text>
+  </g>
+  <g>
+    <use xlink:href="#wrong" x="232" y="89"/>
+    <use xlink:href="#wrong" x="274" y="89"/>
+    <use xlink:href="#wrong" x="316" y="89"/>
+    <use xlink:href="#safe" x="358" y="89"/>
+    <use xlink:href="#safe" x="400" y="89"/>
+    <use xlink:href="#safe" x="442" y="89"/>
+    <use xlink:href="#safe" x="484" y="89"/>
+    <use xlink:href="#safe" x="526" y="89"/>
+    <use xlink:href="#safe" x="568" y="89"/>
+    <use xlink:href="#safe" x="610" y="89"/>
+    <use xlink:href="#safe" x="232" y="158"/>
+    <use xlink:href="#safe" x="274" y="158"/>
+    <use xlink:href="#safe" x="316" y="158"/>
+    <use xlink:href="#safe" x="358" y="158"/>
+    <use xlink:href="#safe" x="400" y="158"/>
+    <use xlink:href="#safe" x="442" y="158"/>
+    <use xlink:href="#safe" x="484" y="158"/>
+    <use xlink:href="#safe" x="526" y="158"/>
+    <use xlink:href="#safe" x="568" y="158"/>
+    <use xlink:href="#safe" x="610" y="158"/>
+  </g>
+  <g font-size="28" text-anchor="end">
+    <text x="770" y="116" fill="#ff8794">3/10</text>
+    <text x="770" y="185" fill="#78f1c5">0/10</text>
+  </g>
+</svg>
