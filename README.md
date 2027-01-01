@@ -8,9 +8,11 @@
 
 ## Hey, I’m Sabeeh 👋
 
-I study **Artificial Intelligence at FAST-NUCES Karachi**. I build tools that repair browser tests, trace AI answers back to their sources, and make sense of images and speech.
+I’m an **AI engineer** studying **Artificial Intelligence at FAST-NUCES Karachi**. I build AI agents, **retrieval-augmented generation (RAG)** systems, and automations that turn emails and documents into structured data.
 
-My favorite part is designing a test that might break the whole thing. What happens if a checkout button moves, a model quotes the right paragraph for the wrong reason, or a network link goes down mid-route?
+I use **LangChain** to load documents and structure model outputs, **LangGraph** to coordinate searches and verify citations, and **n8n** to connect language models to tools people already use, like Gmail and Google Sheets.
+
+I also work on computer vision, speech, and developer tools. My favorite part is designing the test that catches a convincing mistake. Can a model quote the right paragraph and still draw the wrong conclusion?
 
 ## Featured projects
 
@@ -34,6 +36,15 @@ My favorite part is designing a test that might break the whole thing. What happ
   <tr>
     <td><a href="https://healwright.vercel.app/"><strong>Watch demo</strong></a> · <a href="https://github.com/Sabeeh138/HealWright">Code</a></td>
     <td><a href="https://github.com/Sabeeh138/ClaimVeritas/blob/HEAD/docs/ClaimVeritas-Report.pdf"><strong>Read report</strong></a> · <a href="https://github.com/Sabeeh138/ClaimVeritas">Code</a></td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3><a href="https://github.com/Sabeeh138/N8N-Automations/tree/main/HR-Automation">Résumé automation with n8n</a></h3>
+      <p>I built a workflow that watches Gmail for job applications. If the attachment is missing, it sends a reminder. If a PDF arrives, a language model sorts the résumé into one of <strong>11 job categories</strong> and extracts <strong>12 fields</strong>, including experience, current role, and portfolio links.</p>
+      <p>The workflow files the PDF in the right Google Drive folder and adds the applicant’s details to the matching tab in Google Sheets.</p>
+      <p><code>n8n</code> <code>Groq</code> <code>JavaScript</code> <code>Google Workspace</code></p>
+      <a href="https://github.com/Sabeeh138/N8N-Automations/tree/main/HR-Automation"><strong>See the workflow</strong></a> · <a href="https://github.com/Sabeeh138/N8N-Automations/blob/main/HR-Automation/Hr.json">Workflow JSON</a>
+    </td>
   </tr>
 </table>
 
@@ -94,7 +105,8 @@ We used AI-annotated reference answers without independent legal review. [Read t
 </p>
 
 - **Models** · I use PyTorch for vision and reinforcement learning, Whisper for transcription, and OpenCV for video processing.
-- **Retrieval and agents** · I use LangGraph to organize multi-step searches and PostgreSQL with pgvector to find relevant passages.
+- **RAG and agents** · My [LangChain examples](https://github.com/Sabeeh138/GenAI-LangChain) cover document loading, text splitting, and structured output. In ClaimVeritas, LangGraph coordinates keyword search and vector retrieval with PostgreSQL and pgvector.
+- **Automation** · I use [n8n](https://github.com/Sabeeh138/N8N-Automations) and JavaScript to handle missing attachments, parse model responses, and route files to the right folders.
 - **Applications** · I connect Python models to React interfaces with FastAPI and WebSockets, then package services with Docker.
 
 ## More projects
