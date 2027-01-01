@@ -8,11 +8,11 @@
 
 ## Hey, I’m Sabeeh 👋
 
-I’m an **AI engineer** studying **Artificial Intelligence at FAST-NUCES Karachi**. I build AI agents, **retrieval-augmented generation (RAG)** systems, and automations that turn emails and documents into structured data.
+I’m an **AI engineer** studying artificial intelligence at **FAST-NUCES Karachi**. I build **AI agents and automations** that read documents, extract structured data, and take action across apps.
 
-I use **LangChain** to load documents and structure model outputs, **LangGraph** to coordinate searches and verify citations, and **n8n** to connect language models to tools people already use, like Gmail and Google Sheets.
+My work spans **retrieval-augmented generation (RAG)** and **multimodal AI**. I’ve built systems that answer questions with citations you can check and a practice interview coach that combines speech, video, and text.
 
-I also work on computer vision, speech, and developer tools. My favorite part is designing the test that catches a convincing mistake. Can a model quote the right paragraph and still draw the wrong conclusion?
+I like taking a model from training to a working API. My favorite part is testing where it breaks. Can a model quote the right paragraph and still draw the wrong conclusion?
 
 ## Featured projects
 
@@ -30,7 +30,7 @@ I also work on computer vision, speech, and developer tools. My favorite part is
       <p><strong>Fact-checking with citations</strong></p>
       <p>We built a retrieval system that checks claims against 347 sections of the EU AI Act. You can follow each quote back to its source.</p>
       <p><strong>30 of 30 quotes</strong> matched the text exactly.</p>
-      <code>LangGraph</code> <code>pgvector</code>
+      <code>RAG</code> <code>pgvector</code>
     </td>
   </tr>
   <tr>
@@ -38,13 +38,24 @@ I also work on computer vision, speech, and developer tools. My favorite part is
     <td><a href="https://github.com/Sabeeh138/ClaimVeritas/blob/HEAD/docs/ClaimVeritas-Report.pdf"><strong>Read report</strong></a> · <a href="https://github.com/Sabeeh138/ClaimVeritas">Code</a></td>
   </tr>
   <tr>
-    <td colspan="2">
-      <h3><a href="https://github.com/Sabeeh138/N8N-Automations/tree/main/HR-Automation">Résumé automation with n8n</a></h3>
-      <p>I built a workflow that watches Gmail for job applications. If the attachment is missing, it sends a reminder. If a PDF arrives, a language model sorts the résumé into one of <strong>11 job categories</strong> and extracts <strong>12 fields</strong>, including experience, current role, and portfolio links.</p>
-      <p>The workflow files the PDF in the right Google Drive folder and adds the applicant’s details to the matching tab in Google Sheets.</p>
-      <p><code>n8n</code> <code>Groq</code> <code>JavaScript</code> <code>Google Workspace</code></p>
-      <a href="https://github.com/Sabeeh138/N8N-Automations/tree/main/HR-Automation"><strong>See the workflow</strong></a> · <a href="https://github.com/Sabeeh138/N8N-Automations/blob/main/HR-Automation/Hr.json">Workflow JSON</a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sabeeh138/N8N-Automations/tree/main/HR-Automation"><img src="./assets/resume-automation.webp" width="100%" alt="n8n Résumé Automation"></a>
+      <p><strong>From inbox to applicant tracker</strong></p>
+      <p>My workflow reads PDF résumés from Gmail, files them in Google Drive, and updates Google Sheets. If an attachment is missing, it sends a reminder.</p>
+      <p>It extracts <strong>12 fields</strong> and sorts applications into <strong>11 job categories</strong>.</p>
+      <code>n8n</code> <code>Groq</code> <code>JavaScript</code>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sabeeh138/Multimodal-Interview-Intelligence"><img src="./assets/interview-intelligence.webp" width="100%" alt="Multimodal Interview Intelligence"></a>
+      <p><strong>Practice interview coach</strong></p>
+      <p>We built a coach that reviews what you said and how you said it. It compares your transcript with the question and analyzes speaking pace and facial cues.</p>
+      <p>It draws on <strong>past sessions</strong> and coaching guides to generate a follow-up question.</p>
+      <code>Whisper</code> <code>PyTorch</code> <code>RAG</code>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Sabeeh138/N8N-Automations/tree/main/HR-Automation"><strong>See workflow</strong></a> · <a href="https://github.com/Sabeeh138/N8N-Automations/blob/main/HR-Automation/Hr.json">JSON</a></td>
+    <td><a href="https://github.com/Sabeeh138/Multimodal-Interview-Intelligence/blob/main/public/screenshots/results.png"><strong>View dashboard</strong></a> · <a href="https://github.com/Sabeeh138/Multimodal-Interview-Intelligence">Code</a></td>
   </tr>
 </table>
 
@@ -98,24 +109,22 @@ We used AI-annotated reference answers without independent legal review. [Read t
   </tr>
 </table>
 
-## My toolkit
+## What I build
 
 <p align="center">
   <a href="https://github.com/tandpfun/skill-icons"><img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,sklearn,opencv,fastapi,react,postgres,mongodb,docker,aws,git,linux&amp;perline=7" width="440" alt="Python, C++, PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, React, PostgreSQL, MongoDB, Docker, AWS, Git and Linux"></a>
 </p>
 
-- **Models** · I use PyTorch for vision and reinforcement learning, Whisper for transcription, and OpenCV for video processing.
-- **RAG and agents** · My [LangChain examples](https://github.com/Sabeeh138/GenAI-LangChain) cover document loading, text splitting, and structured output. In ClaimVeritas, LangGraph coordinates keyword search and vector retrieval with PostgreSQL and pgvector.
-- **Automation** · I use [n8n](https://github.com/Sabeeh138/N8N-Automations) and JavaScript to handle missing attachments, parse model responses, and route files to the right folders.
-- **Applications** · I connect Python models to React interfaces with FastAPI and WebSockets, then package services with Docker.
+- **Document search and Q&A** · I combine keyword and semantic search to find relevant passages, then check generated quotations against the original text.
+- **AI agents and workflows** · I connect models to APIs, turn messy documents into structured records, and check proposed actions before running them.
+- **Speech and vision** · I build transcription pipelines, train image classifiers, and combine audio and video signals with text.
+- **Model serving and monitoring** · I expose models through APIs, stream results to dashboards, package services in containers, and check for data drift.
+- **Evaluation tools** · I build benchmarks that test how a system responds when evidence is missing, buttons move, or the obvious answer is wrong.
 
 ## More projects
 
 **[Adaptive Routing](https://github.com/Sabeeh138/DRL-Adaptive-Routing) · Reinforcement learning**<br>
 We put DQN, Double DQN and Dijkstra’s algorithm on the same simulated network in ns-3. We then introduced congestion and broken links to see which routes kept packets moving.
-
-**[Multimodal Interview Intelligence](https://github.com/Sabeeh138/Multimodal-Interview-Intelligence) · Speech and vision**<br>
-We combined a Whisper transcript with voice and facial cues to give people feedback on practice interviews. A React dashboard brings the feedback together.
 
 **[VeriDrive](https://github.com/Sabeeh138/Devops-Project) · ML operations**<br>
 We built a review dashboard for a car rental prototype. Reviewers can inspect the reasons behind a model score and record their own decision. The repository also includes drift checks and model promotion with MLflow.
